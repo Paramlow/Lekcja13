@@ -43,9 +43,3 @@ Projekt przedstawia formularz rejestracyjny z wykorzystaniem biblioteki jQuery V
 - własne komunikaty błędów,
 - walidacja formularza po stronie klienta,
 - symulacja sprawdzania loginu AJAX-em przy użyciu pliku JSON.
-
-## Uruchomienie projektu
-
-1. Pobierz repozytorium:
-```bash
-git clone TWOJ_LINK_GITHUB
