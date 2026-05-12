@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formularz rejestracyjny</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- jQuery Validate -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Rejestracja</h2>
+
+    <form id="registerForm">
+
+      <label for="name">Imię</label>
+      <input type="text" id="name" name="name">
+
+      <label for="username">Nazwa użytkownika</label>
+      <input type="text" id="username" name="username">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+
+      <label for="age">Wiek</label>
+      <input type="text" id="age" name="age">
+
+      <label for="password">Hasło</label>
+      <input type="password" id="password" name="password">
+
+      <label for="confirmPassword">Powtórz hasło</label>
+      <input type="password" id="confirmPassword" name="confirmPassword">
+
+      <button type="submit">Zarejestruj się</button>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
